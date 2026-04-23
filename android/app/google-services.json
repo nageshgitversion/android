@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "715324338687",
+    "project_id": "invxtra-local",
+    "storage_bucket": "invxtra-local.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:715324338687:android:8e54d3fd3d73f76f06f7ca",
+        "android_client_info": {
+          "package_name": "com.invxtra.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "715324338687-86hn42ok8l8shg6hetguj5b5lk1145l6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.invxtra.app",
+            "certificate_hash": "a2d3bf0dbfd656ffc15abbf25a75d569379be3c4"
+          }
+        },
+        {
+          "client_id": "715324338687-395j80fisuvoiak12635pm37v953u9ta.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_z4-vMk7KqjcJ_3trX4TLIgvAskd8HjY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "715324338687-395j80fisuvoiak12635pm37v953u9ta.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
